@@ -1,0 +1,1 @@
+# nauraalyanursakinah-naura_alya_nursakinah_XI_PPLG_SMKN-2-PEKANBARU
